@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flow-captcha-solver"
+version = "1.0.1"
+description = "A Python library to solve reCAPTCHA v3 for Google Labs Flow projects"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "Nguyen Van Son", email = "sondev2k@gmail.com"}
+]
+keywords = [
+    "recaptcha",
+    "captcha",
+    "google-labs",
+    "flow",
+    "playwright",
+    "automation"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP :: Browsers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "playwright>=1.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/sonrasa2k/flow-captcha-solver"
+Documentation = "https://github.com/sonrasa2k/flow-captcha-solver#readme"
+Repository = "https://github.com/sonrasa2k/flow-captcha-solver"
+Issues = "https://github.com/sonrasa2k/flow-captcha-solver/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["flow_captcha_solver*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
