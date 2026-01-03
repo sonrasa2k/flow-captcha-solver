@@ -153,6 +153,21 @@ print(MAX_CONSECUTIVE_FAILURES)
 | `reset()` | Reset with new fingerprint |
 | `close()` | Close browser |
 
+## Support
+
+If this project helped you, consider buying me a coffee!
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/sondev2k)
+
+**Bank Transfer:**
+- **MBBank:** `5566788999` - **NGUYEN VAN SON**
+
+## Author
+
+**Nguyen Van Son**
+- GitHub: [@sonrasa2k](https://github.com/sonrasa2k)
+- Email: sondev2k@gmail.com
+
 ## License
 
 MIT License
